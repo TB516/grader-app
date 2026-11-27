@@ -21,5 +21,6 @@ Grader only sends web requests to the project. It does not read the source code,
 
 - Simple HTTP
 - HTTP API I
+- HTTP API II
 
 More assignments are being added.
