@@ -23,5 +23,6 @@ Grader only sends web requests to the project. It does not read the source code,
 - Streaming Media
 - HTTP API I
 - HTTP API II
+- Simple Models
 
 More assignments are being added.

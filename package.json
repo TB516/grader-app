@@ -20,7 +20,8 @@
   },
   "dependencies": {
     "@electron-toolkit/utils": "^4.0.0",
-    "effect": "4.1.2"
+    "effect": "4.1.2",
+    "node-html-parser": "^9.0.7"
   },
   "devDependencies": {
     "@effect/language-service": "^0.87.5",

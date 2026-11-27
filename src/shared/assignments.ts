@@ -3,7 +3,8 @@ export const assignmentNames = [
   'Simple HTTP',
   'Streaming Media',
   'HTTP API I',
-  'HTTP API II'
+  'HTTP API II',
+  'Simple Models'
 ] as const;
 
 export type AssignmentName = (typeof assignmentNames)[number];
